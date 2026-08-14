@@ -1,0 +1,3 @@
+/home/saloon/developpement/licheerv/LicheeRVNano/Projects/Yolov8/build/CMakeFiles/sample_yolov8.dir
+/home/saloon/developpement/licheerv/LicheeRVNano/Projects/Yolov8/build/CMakeFiles/edit_cache.dir
+/home/saloon/developpement/licheerv/LicheeRVNano/Projects/Yolov8/build/CMakeFiles/rebuild_cache.dir
