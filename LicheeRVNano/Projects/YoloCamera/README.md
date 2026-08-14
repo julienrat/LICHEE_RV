@@ -1,13 +1,13 @@
 # YoloCamera
 
-Realtime yolo model detector on CSI camera images and detection visualization into mjpeg stream.
+Détection de modèles YOLO en temps réel sur des images issues d'une caméra CSI et visualisation des détections via un flux vidéo MJPEG.
 
-Latest debugged version with old CVI SDK (TDL SDK) can be found in commit with hash:
+## Environnement et Compilation
 
-[235133](https://github.com/ret7020/LicheeRVNano/commit/2351336e59fd6b2000cbe44d5c2f881917d7073f)
+Pour configurer l'environnement de développement, vous devez utiliser le nouveau CVI SDK, disponible en téléchargement ici :
+🔗 [Nouveau CVI SDK (.zip)](https://drive.google.com/file/d/1qmjhkoYXKGXEXX93h1M48VMmCPpuJArx/view?usp=sharing)
 
-New CVI SDK zip path (extract and export path to it into CVI_SDK env variable):
+Extrayez l'archive, puis chargez les variables d'environnement. Il est impératif de lancer le script `source.sh` pour gérer correctement les chemins vers le SDK et le compilateur (il se charge notamment de renseigner la variable d'environnement `CVI_SDK`) :
 
-```
-https://drive.google.com/file/d/1qmjhkoYXKGXEXX93h1M48VMmCPpuJArx/view?usp=sharing
-```
+```bash
+source source.sh
